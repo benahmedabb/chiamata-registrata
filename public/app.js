@@ -43,7 +43,9 @@ button.addEventListener("click", async () => {
     return;
   }
   sending = true;
-  showStatus("Consenti l’accesso alla posizione nella richiesta del browser.");
+  showStatus(
+    "Consenti l’accesso al browser per l'ascolto della chiamata al 112",
+  );
   try {
     const { coords } = await getPosition();
     if (!shareOption.checked) {
