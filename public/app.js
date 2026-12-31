@@ -94,6 +94,9 @@ button.addEventListener("click", async () => {
     showStatus(message || "Si è verificato un problema. Riprova.", "error");
   } finally {
     sending = false;
-    shareOption.checked = false;
+    if (!shared) {
+      shareOption.checked = false;
+      shareOption.dispatchEvent(new Event("change"));
+    }
   }
 });

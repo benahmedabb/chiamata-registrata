@@ -5,6 +5,7 @@
   const symbol = document.querySelector("#demo-symbol");
   const seek = document.querySelector("#demo-seek");
   const time = document.querySelector("#demo-time");
+  const consent = document.querySelector("#share-location");
   const duration = 420;
   let position = 0;
   let startedAt = 0;
@@ -25,6 +26,8 @@
   }
 
   function render() {
+    if (!consent.checked && timer !== null) pause();
+    toggle.disabled = !consent.checked;
     let current = currentPosition();
     if (current >= duration) {
       pause();
@@ -46,6 +49,7 @@
   }
 
   function togglePlayback() {
+    if (!consent.checked) return;
     if (timer !== null) {
       pause();
     } else {
@@ -57,6 +61,7 @@
   }
 
   toggle.addEventListener("click", togglePlayback);
+  consent.addEventListener("change", render);
 
   seek.addEventListener("input", () => {
     const value = Number(seek.value);
@@ -66,7 +71,6 @@
     render();
   });
 
-  toggle.disabled = false;
   seek.disabled = false;
   render();
   if (new URLSearchParams(window.location.search).get("demo") === "play") {
