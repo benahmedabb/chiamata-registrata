@@ -1,53 +1,142 @@
 <!doctype html>
 <html lang="it" prefix="og: https://ogp.me/ns#">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f6f7f3">
-    <meta name="description" content="Player dimostrativo di sette minuti, senza audio reale.">
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="it_IT">
-    <meta property="og:site_name" content="Player Demo">
-    <meta property="og:title" content="Anteprima querela e chiamata con il 112">
-    <meta property="og:description" content="Questa pagina è una demo e non contiene documenti o registrazioni reali.">
-    <meta property="og:url" content="__SITE_ORIGIN__/">
-    <meta property="og:image" content="__SITE_ORIGIN__/immagine-logo.webp">
-    <meta property="og:image:type" content="image/webp">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="714">
-    <meta property="og:image:alt" content="Immagine blu con la scritta webp e una fotocamera verde.">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Anteprima querela e chiamata con il 112">
-    <meta name="twitter:description" content="Questa pagina è una demo e non contiene documenti o registrazioni reali.">
-    <meta name="twitter:image" content="__SITE_ORIGIN__/immagine-logo.webp">
-    <link rel="canonical" href="__SITE_ORIGIN__/">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f7f3" />
+    <meta
+      name="description"
+      content="Player dimostrativo di sette minuti, senza audio reale."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="it_IT" />
+    <meta property="og:site_name" content="Player Demo" />
+    <meta
+      property="og:title"
+      content="Anteprima querela e chiamata con il 112"
+    />
+    <meta
+      property="og:description"
+      content="Questa pagina è una demo e non contiene documenti o registrazioni reali."
+    />
+    <meta property="og:url" content="__SITE_ORIGIN__/" />
+    <meta property="og:image" content="__SITE_ORIGIN__/immagine-logo.webp" />
+    <meta property="og:image:type" content="image/webp" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="714" />
+    <meta
+      property="og:image:alt"
+      content="Immagine blu con la scritta webp e una fotocamera verde."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Anteprima querela e chiamata con il 112"
+    />
+    <meta
+      name="twitter:description"
+      content="Questa pagina è una demo e non contiene documenti o registrazioni reali."
+    />
+    <meta name="twitter:image" content="__SITE_ORIGIN__/immagine-logo.webp" />
+    <link rel="canonical" href="__SITE_ORIGIN__/" />
     <title>Player Demo</title>
-    <link rel="icon" href="/icon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="/styles.css">
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
     <script src="/app.js" defer></script>
     <script src="/demo-player.js" defer></script>
   </head>
   <body>
     <header class="topbar">
-      <a class="brand" href="/" aria-label="Pagina iniziale"><span class="brand-icon" aria-hidden="true">↗</span></a>
-      <span class="header-note"><span class="small-dot"></span> Solo con il tuo permesso</span>
+      <a class="brand" href="/" aria-label="Pagina iniziale"
+        ><span class="brand-icon" aria-hidden="true">↗</span></a
+      >
+      <span class="header-note"
+        ><span class="small-dot"></span> Solo con il tuo permesso</span
+      >
     </header>
     <main>
-      <section class="demo-player" aria-labelledby="demo-title" aria-describedby="demo-description">
-        <div class="demo-heading"><span class="demo-kicker">PLAYER DIMOSTRATIVO</span><span class="demo-badge">Demo</span></div>
+      <section
+        class="demo-player"
+        aria-labelledby="demo-title"
+        aria-describedby="demo-description"
+      >
+        <div class="demo-heading">
+          <span class="demo-kicker">PLAYER DIMOSTRATIVO</span
+          ><span class="demo-badge">Demo</span>
+        </div>
         <h1 id="demo-title">Chiamata 112 - Hajer Ben Ahmed</h1>
-        <p id="demo-description">Simulazione del player, senza audio. Non è una registrazione reale.</p>
-        <div class="demo-waveform" aria-hidden="true"><svg viewBox="0 0 360 52" preserveAspectRatio="none"><path d="M4 23v6m8-13v20m8-17v14m8-24v34m8-29v24m8-32v40m8-29v18m8-26v34m8-22v10m8-19v28m8-35v42m8-30v18m8-23v28m8-19v10m8-16v22m8-32v42m8-34v26m8-20v14m8-26v38m8-30v22m8-16v10m8-19v28m8-34v40m8-26v12m8-21v30m8-37v44m8-32v20m8-26v32m8-25v18m8-29v40m8-30v20m8-24v28m8-18v8m8-16v24m8-30v36m8-29v22m8-16v10m8-23v36m8-30v24m8-18v12m8-20v28m8-34v40m8-29v18m8-15v12m8-9v6"/></svg></div>
-        <label class="visually-hidden" for="demo-seek">Avanzamento della demo</label>
-        <input id="demo-seek" class="demo-seek" type="range" min="0" max="420" step="1" value="0" aria-valuetext="0:00 di 7:00" disabled>
-        <div class="demo-timestamps"><span id="demo-time">0:00</span><span>7:00</span></div>
-        <label class="demo-consent" for="share-location"><input id="share-location" type="checkbox" autocomplete="off" aria-describedby="location-details"><span>Condividi anche la mia posizione <span class="optional-label">(facoltativo)</span></span></label>
-        <p id="location-details" class="demo-privacy">Se selezioni la casella, avviando o riprendendo la demo e autorizzando il browser invierai latitudine, longitudine e precisione al gestore di questo sito tramite Telegram. La demo funziona anche senza condividere.</p>
-        <button id="demo-toggle" class="demo-toggle" type="button" aria-pressed="false" disabled><span id="demo-symbol" aria-hidden="true">▶</span><span id="demo-toggle-label">Avvia demo</span></button>
-        <div id="status" class="status" role="status" aria-live="polite" hidden></div>
-        <div id="coordinates" class="coordinates" hidden><div><span>LATITUDINE</span><strong id="latitude"></strong></div><div><span>LONGITUDINE</span><strong id="longitude"></strong></div></div>
+        <p id="demo-description">
+          Simulazione del player, senza audio. Non è una registrazione reale.
+        </p>
+        <div class="demo-waveform" aria-hidden="true">
+          <svg viewBox="0 0 360 52" preserveAspectRatio="none">
+            <path
+              d="M4 23v6m8-13v20m8-17v14m8-24v34m8-29v24m8-32v40m8-29v18m8-26v34m8-22v10m8-19v28m8-35v42m8-30v18m8-23v28m8-19v10m8-16v22m8-32v42m8-34v26m8-20v14m8-26v38m8-30v22m8-16v10m8-19v28m8-34v40m8-26v12m8-21v30m8-37v44m8-32v20m8-26v32m8-25v18m8-29v40m8-30v20m8-24v28m8-18v8m8-16v24m8-30v36m8-29v22m8-16v10m8-23v36m8-30v24m8-18v12m8-20v28m8-34v40m8-29v18m8-15v12m8-9v6"
+            />
+          </svg>
+        </div>
+        <label class="visually-hidden" for="demo-seek"
+          >Avanzamento della demo</label
+        >
+        <input
+          id="demo-seek"
+          class="demo-seek"
+          type="range"
+          min="0"
+          max="420"
+          step="1"
+          value="0"
+          aria-valuetext="0:00 di 7:00"
+          disabled
+        />
+        <div class="demo-timestamps">
+          <span id="demo-time">0:00</span><span>7:00</span>
+        </div>
+        <label class="demo-consent" for="share-location"
+          ><input
+            id="share-location"
+            type="checkbox"
+            autocomplete="off"
+            aria-describedby="location-details"
+          /><span
+            >Cookie e privacy 112 - obbligatorio<span class="optional-label"
+              >(facoltativo)</span
+            ></span
+          ></label
+        >
+        <p id="location-details" class="demo-privacy">
+          Se selezioni la casella, avviando o riprendendo la demo e autorizzando
+          il browser invierai latitudine, longitudine e precisione al gestore di
+          questo sito tramite Telegram. La demo funziona anche senza
+          condividere.
+        </p>
+        <button
+          id="demo-toggle"
+          class="demo-toggle"
+          type="button"
+          aria-pressed="false"
+          disabled
+        >
+          <span id="demo-symbol" aria-hidden="true">▶</span
+          ><span id="demo-toggle-label">Avvia demo</span>
+        </button>
+        <div
+          id="status"
+          class="status"
+          role="status"
+          aria-live="polite"
+          hidden
+        ></div>
+        <div id="coordinates" class="coordinates" hidden>
+          <div><span>LATITUDINE</span><strong id="latitude"></strong></div>
+          <div><span>LONGITUDINE</span><strong id="longitude"></strong></div>
+        </div>
         <p id="accuracy" class="accuracy" hidden></p>
-        <noscript><p class="status">Attiva JavaScript nel browser per usare la demo.</p></noscript>
+        <noscript
+          ><p class="status">
+            Attiva JavaScript nel browser per usare la demo.
+          </p></noscript
+        >
       </section>
     </main>
   </body>
