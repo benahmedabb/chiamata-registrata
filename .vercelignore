@@ -1,0 +1,6 @@
+.env*
+dist/
+test/
+scripts/
+README.md
+public/logo-polizia.webp
