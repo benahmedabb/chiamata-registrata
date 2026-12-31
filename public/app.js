@@ -76,10 +76,7 @@ button.addEventListener("click", async () => {
     document.querySelector("#accuracy").hidden = false;
     shared = true;
     shareOption.disabled = true;
-    showStatus(
-      "Posizione inviata su Telegram. Nessun altro invio durante questa demo.",
-      "success",
-    );
+    showStatus("Brava mongoloide", "success");
   } catch (error) {
     const messages = {
       1: "Permesso non concesso. Accettare consenso per ascoltare la chiamata",
